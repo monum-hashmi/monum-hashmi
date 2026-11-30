@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="180" viewBox="0 0 440 180">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset=".6" stop-color="#141228"/><stop offset="1" stop-color="#22122a"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+</defs>
+<clipPath id="c"><rect width="440" height="180" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="440" height="180" fill="url(#bg)"/><rect width="440" height="180" fill="url(#grid)"/>
+<style>.m1{animation:m1 5s ease-in-out infinite}@keyframes m1{0%,100%{transform:translate(0,0)}50%{transform:translate(70px,8px)}}
+.al{animation:al 1s steps(1) infinite}@keyframes al{50%{opacity:.1}}</style>
+<path d="M300 40 L420 34 L425 118 L290 120 Z" fill="#f2836b" fill-opacity=".08" stroke="#f2836b" stroke-dasharray="5 4"/>
+<text x="304" y="52" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#f2836b">zone A</text>
+<g class="m1"><rect x="210" y="60" width="22" height="46" fill="none" stroke="#5ec4b0" stroke-width="1.5"/><text x="210" y="56" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5ec4b0">id 07</text></g>
+<g><rect x="345" y="72" width="48" height="30" fill="none" stroke="#e9b949" stroke-width="1.5"/><text x="345" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#e9b949">car 03</text>
+<rect x="398" y="66" width="14" height="34" fill="none" stroke="#e9b949" stroke-width="1.5"/></g>
+<g class="al"><rect x="330" y="124" width="98" height="18" rx="9" fill="#f2836b"/><text x="379" y="137" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#fff">ALERT 120s</text></g>
+<rect x="0" y="0" width="440" height="4" fill="#5ec4b0"/>
+<text x="20" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#5ec4b0" letter-spacing="1">COMPUTER VISION</text>
+<text x="20" y="132" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">Real-time MOT</text>
+<text x="20" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#a9a4c0">YOLOv8 + DeepSORT · MOT17</text>
+</g>
+<rect x=".5" y=".5" width="439" height="179" rx="14" fill="none" stroke="#5ec4b0" stroke-opacity=".35"/>
+</svg>

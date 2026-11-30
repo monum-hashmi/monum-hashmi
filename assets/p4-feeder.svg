@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="180" viewBox="0 0 440 180">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset=".6" stop-color="#141228"/><stop offset="1" stop-color="#22122a"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+</defs>
+<clipPath id="c"><rect width="440" height="180" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="440" height="180" fill="url(#bg)"/><rect width="440" height="180" fill="url(#grid)"/>
+<style>.ln{stroke-dasharray:420;animation:ln 4s ease-in-out infinite}@keyframes ln{0%{stroke-dashoffset:420}60%,100%{stroke-dashoffset:0}}
+.zap{animation:zp 2.2s steps(1) infinite}@keyframes zp{0%,8%,16%{opacity:1}4%,12%,20%,100%{opacity:.15}}</style>
+<line x1="220" y1="105" x2="420" y2="105" stroke="#fff" stroke-opacity=".15"/>
+<rect x="220" y="40" width="200" height="65" fill="#e9b949" fill-opacity=".04"/>
+<line x1="220" y1="58" x2="420" y2="58" stroke="#f2836b" stroke-dasharray="3 4" stroke-opacity=".7"/>
+<text x="420" y="54" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#f2836b">capacity</text>
+<path class="ln" d="M220 94 L230 83 L240 81 L250 84 L260 79 L270 65 L280 54 L290 58 L300 67 L310 70 L320 65 L330 67 L340 80 L350 95 L360 97 L370 90 L380 87 L390 93 L400 96 L410 85 L420 69" fill="none" stroke="#e9b949" stroke-width="2.5" stroke-linejoin="round"/>
+<path class="zap" d="M392 64 l-8 16 h7 l-5 14 l13-19 h-7 l6-11z" fill="#e9b949"/>
+<rect x="0" y="0" width="440" height="4" fill="#e9b949"/>
+<text x="20" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#e9b949" letter-spacing="1">HACKATHON · ENERGY</text>
+<text x="20" y="132" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">TechnoVerse 5.0</text>
+<text x="20" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#a9a4c0">trip risk · demand · load-shedding</text>
+</g>
+<rect x=".5" y=".5" width="439" height="179" rx="14" fill="none" stroke="#e9b949" stroke-opacity=".35"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#5ec4b0" stop-opacity="0"/><stop offset=".3" stop-color="#5ec4b0"/><stop offset=".7" stop-color="#f2836b"/><stop offset="1" stop-color="#f2836b" stop-opacity="0"/></linearGradient></defs>
+<style>.w{animation:w 6s linear infinite}@keyframes w{to{transform:translateX(-200px)}}</style>
+<g class="w"><path d="M0 12 Q50 4 100 12 Q150 20 200 12 Q250 4 300 12 Q350 20 400 12 Q450 4 500 12 Q550 20 600 12 Q650 4 700 12 Q750 20 800 12 Q850 4 900 12 Q950 20 1000 12 Q1050 4 1100 12 Q1150 20 1200 12" fill="none" stroke="url(#g)" stroke-width="2"/></g>
+</svg>
